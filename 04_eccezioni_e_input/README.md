@@ -1,0 +1,2 @@
+# esercizio eccezioni-input
+In questa cartella è presente l'esercizio che ha segnato il mio passaggio dallo svolgere una semplice traccia scrivendo una funzione, alla ricerca di un'interattività tra la macchina e l'utente. Creare un'interfaccia, per quanto rudimentale, non è necessariamente semplice, e questo è stato un primo tentativo di cui sono molto soddisfatto.

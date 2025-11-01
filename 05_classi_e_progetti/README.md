@@ -1,0 +1,3 @@
+# esercizi-classi-progetti
+
+In questa sezione della repository, presento il frutto del mio lavoro. Quelli che erano in partenza degli esercizi (molto complessi), sono diventati una mini-app per il terminale. Probabilmente ci sono modi più efficienti di creare progetti simili, ma ho voluto mettere a frutto tutte le conoscenze che ho appreso per creare qualcosa di più interattivo, e devo dire che sono molto soddisfatto di ciò che è venuto fuori.

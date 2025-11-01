@@ -1,0 +1,3 @@
+# esercizi-ricorsione
+
+In questa sezione della repository, presento due esercizi tra i più complessi, in cui vado a cimentarmi sulla ricorsione. La difficoltà principale è stata comprendere come far fuzionare tutto dando solo piccole istruzioni, quasi come se il programma fosse una "magia" che sa già cosa fare. In questo caso, crearsi uno schema mentale pensando a tutte le azioni che la macchina deve compiere per risolvere piccoli casi, è la chiave per comprendere l'approccio.
