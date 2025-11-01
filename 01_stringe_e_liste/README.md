@@ -1,0 +1,2 @@
+# esercizi-stringhe-liste
+In questa sezione della repository, presento degli esercizi basilari di Python. Per svolgerli uso semplicemente funzioni built-in di python (split(), lower(), count(), etc), cicli, list/dictionary comprehension.
