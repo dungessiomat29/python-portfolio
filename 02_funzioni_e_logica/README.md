@@ -1,2 +1,2 @@
-#esercizi-funzioni-logica
+# esercizi-funzioni-logica
 In questa sezione della repository, presento alcuni esercizi già più complessi. Per svolgerli, talvolta, ho creato più funzioni in modo da dividermi i compiti per poi richiamarne una dentro l'altra. Si tratta di esercizi che possono essere più insidiosi, specialmente quello sul LIS, che mi ha richiesto molto più tempo per arrivare ad una soluzione organica
